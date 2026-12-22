@@ -32,10 +32,8 @@ target_width() {
     */feature-graphic/*)           echo 0 ;;
     # できることページ末尾のテーマ紹介のみ。最大220px表示
     */screenshots/premium-themes.png) echo 540 ;;
-    # ヒーローで価格欄を最大約450pxまで拡大表示
-    */screenshots/price-comparison.png) echo 1080 ;;
-    # その他の端末スクショは最大約330px表示
-    */screenshots/*)               echo 810 ;;
+    # 機能紹介・使い方の拡大表示は最大450px。価格比較はヒーローの抜粋にも使用
+    */screenshots/*)               echo 1080 ;;
     *)                             echo 0 ;;
   esac
 }
@@ -57,6 +55,9 @@ while IFS= read -r png; do
   src_width=$(sips -g pixelWidth "$png" | awk '/pixelWidth/{print $2}')
   if [[ "$width" -gt 0 && "$width" -lt "$src_width" ]]; then
     cwebp -q "$QUALITY" -resize "$width" 0 -quiet "$png" -o "$webp"
+  elif [[ "$width" -eq 1080 ]]; then
+    # 拡大表示用の原寸スクショは、文字の可読性を保ちながら転送量を抑える。
+    cwebp -m 6 -q 80 -quiet "$png" -o "$webp"
   else
     cwebp -q "$QUALITY" -quiet "$png" -o "$webp"
   fi

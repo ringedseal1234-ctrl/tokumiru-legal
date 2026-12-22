@@ -4,6 +4,21 @@
     <path d="M6 16V7H15M33 7H42V16M42 32V41H33M15 41H6V32"/>
     <path d="M13 15V33M18 15V33M24 15V33M32 15V33M36 15V33"/>
     <path stroke="#008659" stroke-width="4" d="M4 24H44"/>
+  {% when 'compare' %}
+    <path d="M4 9H24L44 28L27 44L4 22Z" fill="#ffdf60"/>
+    <circle cx="13" cy="16" r="2.6"/>
+    <path d="M23 21L26 28L32 23M26 28L30 34M23 31L31 26"/>
+  {% when 'watch' %}
+    <path d="M18 36A6 6 0 0 0 30 36" fill="white"/>
+    <path d="M24 4V9M6 34C15 27 6 9 24 9S33 27 42 34Z" fill="#ffda48"/>
+  {% when 'chart' %}
+    <path d="M6 38V23H14V38M20 38V15H28V38M34 38V6H42V38Z" fill="#54cf92"/>
+    <path d="M4 39H44"/>
+  {% when 'family' %}
+    <circle cx="32" cy="15" r="8" fill="#ffdb52"/>
+    <path d="M20 39Q19 24 32 24T44 39Z" fill="#ffdb52"/>
+    <circle cx="17" cy="14" r="9" fill="white"/>
+    <path d="M3 39Q2 23 17 23T31 39Z" fill="#83d9b5"/>
   {% when 'record' %}
     <path d="M10 5H37V42L32 39L26 42L20 39L15 42L10 39Z" fill="#fff"/>
     <path d="M17 14H30M17 21H25M17 28H21"/>

@@ -16,36 +16,34 @@ preload_image: /assets/images/store/screenshots/price-comparison.webp
       <h1 id="features-title">できること</h1>
       <p class="hero__tagline">撮って、比べて、<br>買い時がわかる。</p>
       <nav class="feature-index" aria-label="機能一覧">
-        <a href="#scan"><span>01</span>撮る</a>
-        <a href="#compare"><span>02</span>比べる</a>
-        <a href="#pricebook"><span>03</span>買い時を知る</a>
-        <a href="#watch"><span>04</span>値下がりを待つ</a>
-        <a href="#review"><span>05</span>振り返る</a>
-        <a href="#share"><span>06</span>共有する</a>
-        <a href="#map"><span>07</span>探す</a>
+        <a href="#scan">{% include symbol.html icon="scan" %}<span>01</span>撮る</a>
+        <a href="#compare">{% include symbol.html icon="compare" %}<span>02</span>比べる</a>
+        <a href="#pricebook">{% include symbol.html icon="record" %}<span>03</span>買い時を知る</a>
+        <a href="#watch">{% include symbol.html icon="watch" %}<span>04</span>値下がりを待つ</a>
+        <a href="#review">{% include symbol.html icon="chart" %}<span>05</span>振り返る</a>
+        <a href="#share">{% include symbol.html icon="family" %}<span>06</span>共有する</a>
+        <a href="#map">{% include symbol.html icon="map" %}<span>07</span>探す</a>
         <a href="#premium">無料版とPremium</a>
         <a href="#limits">対応していないもの</a>
       </nav>
     </div>
     <div class="feature-fan">
-      <figure class="phone"><img src="{{ "/assets/images/store/screenshots/buying-time-note.webp" | relative_url }}" width="810" height="1800" fetchpriority="high" decoding="async" alt=""></figure>
+      <figure class="phone"><img src="{{ "/assets/images/store/screenshots/buying-time-note.webp" | relative_url }}" width="1080" height="2400" fetchpriority="high" decoding="async" alt=""></figure>
       <figure class="phone"><img src="{{ "/assets/images/store/screenshots/price-comparison.webp" | relative_url }}" width="1080" height="2400" fetchpriority="high" decoding="async" alt="トクミルの価格比較画面"></figure>
-      <figure class="phone"><img src="{{ "/assets/images/store/screenshots/lowest-price-map.webp" | relative_url }}" width="810" height="1800" decoding="async" alt=""></figure>
+      <figure class="phone"><img src="{{ "/assets/images/store/screenshots/lowest-price-map.webp" | relative_url }}" width="1080" height="2400" decoding="async" alt=""></figure>
     </div>
   </div>
   <div class="scroll-cue" aria-hidden="true"><span>SCROLL TO DISCOVER</span><i></i></div>
 </section>
 
 <div class="features-page-content">
-<section class="features-manifesto content-shell">
-<div class="feature-intro">
+<section class="features-manifesto feature-intro content-shell">
   <div><p class="eyebrow">The everyday price companion</p><h2>撮って比べるだけで、<br><em>いちばん安い</em>が見つかる</h2></div>
   <p>買い物中の「これ、どっちがお得？」に、撮影から記録までひとつの流れで答えます。</p>
-</div>
-
 </section>
 
-<nav class="feature-journey-nav" aria-label="機能一覧">
+<div class="feature-bar">
+<nav class="feature-journey-nav" id="features-list" aria-label="機能一覧">
   <a href="#scan">01 撮る</a>
   <a href="#compare">02 比べる</a>
   <a href="#pricebook">03 買い時を知る</a>
@@ -56,41 +54,49 @@ preload_image: /assets/images/store/screenshots/price-comparison.webp
   <a href="#premium">無料版とPremium</a>
   <a href="#limits">対応していないもの</a>
 </nav>
+</div>
 
 <section class="feature-showcase content-shell">
   <article id="scan" class="feature-card">
-    <div class="feature-card__visual"><span class="feature-card__visual-label">01 / SCAN</span><img src="{{ "/assets/images/store/screenshots/home.webp" | relative_url }}" width="810" height="1800" loading="lazy" alt="トクミルのホーム画面"></div>
-    <div class="feature-card__copy"><p class="feature-card__number">01 / SCAN</p><h2>商品と値札を撮る</h2><h3>バーコードが読めなくても、パッケージから探せる</h3><p>商品のJANコードをカメラでスキャンし、値札の価格も比較に加えられます。バーコードをスキャンできない商品は、パッケージを撮影して候補を探せます。商品名で検索することもできます。</p><p class="feature-card__hint">明るい場所で商品正面を枠内に収めると認識しやすくなります。スキャンした内容は、確定する前に確認してください。</p></div>
+    <div class="feature-card__copy"><p class="feature-card__number">01 / SCAN</p><h2>商品と値札を撮る</h2><h3><span>バーコードが読めなくても、</span>パッケージから探せる</h3><p>商品のJANコードをカメラでスキャンし、値札の価格も比較に加えられます。バーコードをスキャンできない商品は、パッケージを撮影して候補を探せます。商品名で検索することもできます。</p></div>
+    <div class="feature-card__visual" data-preview><span class="feature-card__visual-label">01 / SCAN</span><div class="screen-window"><img src="{{ "/assets/images/store/screenshots/home.webp" | relative_url }}" width="1080" height="2400" loading="lazy" alt="トクミルのホーム画面"></div></div>
+    <p class="feature-card__hint">明るい場所で商品正面を枠内に収めると認識しやすくなります。スキャンした内容は、確定する前に確認してください。</p>
   </article>
 
   <article id="compare" class="feature-card">
-    <div class="feature-card__visual"><span class="feature-card__visual-label">02 / COMPARE</span><img src="{{ "/assets/images/store/screenshots/price-comparison.webp" | relative_url }}" width="1080" height="2400" loading="lazy" alt="トクミルの価格比較画面"></div>
-    <div class="feature-card__copy"><p class="feature-card__number">02 / COMPARE</p><h2>本当の最安値を比べる</h2><h3>ネットと店頭の価格を、単価まで比べる</h3><p>楽天市場・Yahoo!ショッピングの検索結果と店頭価格を、1個あたりの価格で比較。送料無料・新品・単品などの条件で絞り込めます。Amazonは検索結果ページを開いて確認できます。</p><p class="feature-card__hint">価格・在庫・送料は取得時点の参考情報です。購入前に販売元の最新情報を確認してください。</p></div>
+    <div class="feature-card__copy"><p class="feature-card__number">02 / COMPARE</p><h2>本当の最安値を比べる</h2><h3>ネットと店頭の価格を、単価まで比べる</h3><p>楽天市場・Yahoo!ショッピングの検索結果と店頭価格を、1個あたりの価格で比較。送料無料・新品・単品などの条件で絞り込めます。Amazonは検索結果ページを開いて確認できます。</p></div>
+    <div class="feature-card__visual" data-preview><span class="feature-card__visual-label">02 / COMPARE</span><div class="screen-window"><img src="{{ "/assets/images/store/screenshots/price-comparison.webp" | relative_url }}" width="1080" height="2400" loading="lazy" alt="トクミルの価格比較画面"></div></div>
+    <p class="feature-card__hint">価格・在庫・送料は取得時点の参考情報です。購入前に販売元の最新情報を確認してください。</p>
   </article>
 
   <article id="pricebook" class="feature-card">
-    <div class="feature-card__visual"><span class="feature-card__visual-label">03 / PRICE BOOK</span><img src="{{ "/assets/images/store/screenshots/buying-time-note.webp" | relative_url }}" width="810" height="1800" loading="lazy" alt="トクミルの買い時ノート画面"></div>
-    <div class="feature-card__copy"><p class="feature-card__number">03 / PRICE BOOK</p><h2>買い時を見つける</h2><h3>あなたの最安値と、ネットの相場をあわせて見る</h3><p>購入記録から、自分がこれまでで一番安く買えた最安値を確認できます。購入した商品のネット相場を自動でチェックし、相場の傾向と買い時の目安を表示します。</p><p class="feature-card__hint">相場の自動チェックは無料版で2件、Premiumで20件まで。単価推移のグラフと地域の店頭相場はPremiumで表示されます。</p></div>
+    <div class="feature-card__copy"><p class="feature-card__number">03 / PRICE BOOK</p><h2>買い時を見つける</h2><h3><span>あなたの最安値と、</span><span>ネットの相場をあわせて見る</span></h3><p>購入記録から、自分がこれまでで一番安く買えた最安値を確認できます。購入した商品のネット相場を自動でチェックし、相場の傾向と買い時の目安を表示します。</p></div>
+    <div class="feature-card__visual" data-preview><span class="feature-card__visual-label">03 / PRICE BOOK</span><div class="screen-window"><img src="{{ "/assets/images/store/screenshots/buying-time-note.webp" | relative_url }}" width="1080" height="2400" loading="lazy" alt="トクミルの買い時ノート画面"></div></div>
+    <p class="feature-card__hint">相場の自動チェックは無料版で2件、Premiumで20件まで。単価推移のグラフと地域の店頭相場はPremiumで表示されます。</p>
   </article>
 
   <article id="watch" class="feature-card">
-    <div class="feature-card__visual"><span class="feature-card__visual-label">04 / WATCH</span><img src="{{ "/assets/images/store/screenshots/my-list.webp" | relative_url }}" width="810" height="1800" loading="lazy" alt="トクミルのマイリスト画面"></div>
-    <div class="feature-card__copy"><p class="feature-card__number">04 / WATCH</p><h2>値下がりを待つ</h2><h3>マイリストに入れて、目標価格を決めておく</h3><p>気になる商品をマイリストに保存し、目標価格を設定できます。目標価格まで下がると、アプリ内の表示や通知でお知らせします。</p><p class="feature-card__hint">マイリストは無料版で10件、Premiumで20件まで登録できます。通知は端末設定や価格の更新状況により届かない場合があります。</p></div>
+    <div class="feature-card__copy"><p class="feature-card__number">04 / WATCH</p><h2>値下がりを待つ</h2><h3><span>マイリストに入れて、</span>目標価格を決めておく</h3><p>気になる商品をマイリストに保存し、目標価格を設定できます。目標価格まで下がると、アプリ内の表示や通知でお知らせします。</p></div>
+    <div class="feature-card__visual" data-preview><span class="feature-card__visual-label">04 / WATCH</span><div class="screen-window"><img src="{{ "/assets/images/store/screenshots/my-list.webp" | relative_url }}" width="1080" height="2400" loading="lazy" alt="トクミルのマイリスト画面"></div></div>
+    <p class="feature-card__hint">マイリストは無料版で10件、Premiumで20件まで登録できます。通知は端末設定や価格の更新状況により届かない場合があります。</p>
   </article>
 
   <article id="review" class="feature-card">
-    <div class="feature-card__visual"><span class="feature-card__visual-label">05 / REVIEW</span><img src="{{ "/assets/images/store/screenshots/savings-report.webp" | relative_url }}" width="810" height="1800" loading="lazy" alt="トクミルの節約レポート画面"></div>
-    <div class="feature-card__copy"><p class="feature-card__number">05 / REVIEW</p><h2>節約を振り返る</h2><h3>小さな差額を、月ごと・年ごとにまとめて見る</h3><p>購入時に記録した差額を、月ごと・年ごとに確認できます。カテゴリや購入元（店頭・楽天など）ごとの内訳も見られます。</p><p class="feature-card__hint">記録したデータの扱いは、<a href="{{ "/privacy.html" | relative_url }}">プライバシーポリシー</a>で確認できます。</p></div>
+    <div class="feature-card__copy"><p class="feature-card__number">05 / REVIEW</p><h2>節約を振り返る</h2><h3><span>小さな差額を、</span>月ごと・年ごとにまとめて見る</h3><p>購入時に記録した差額を、月ごと・年ごとに確認できます。カテゴリや購入元（店頭・楽天など）ごとの内訳も見られます。</p></div>
+    <div class="feature-card__visual" data-preview><span class="feature-card__visual-label">05 / REVIEW</span><div class="screen-window"><img src="{{ "/assets/images/store/screenshots/savings-report.webp" | relative_url }}" width="1080" height="2400" loading="lazy" alt="トクミルの節約レポート画面"></div></div>
+    <p class="feature-card__hint">記録したデータの扱いは、<a href="{{ "/privacy.html" | relative_url }}">プライバシーポリシー</a>で確認できます。</p>
   </article>
 
   <article id="share" class="feature-card">
-    <div class="feature-card__visual"><span class="feature-card__visual-label">06 / SHARE</span><img src="{{ "/assets/images/store/screenshots/family-sharing.webp" | relative_url }}" width="810" height="1800" loading="lazy" alt="パパとママとわたしの節約を確認できる家族レポート画面"></div>
-    <div class="feature-card__copy"><p class="feature-card__number">06 / SHARE</p><h2>家族で共有する</h2><h3>買い物リストも節約記録も、家族みんなで</h3><p>招待コードで家族グループに参加すると、買い物リストや節約記録を家族で共有できます。だれがいくら節約したかも、メンバーごとに確認できます。</p><p class="feature-card__hint">家族は無料版で3人、Premiumで7人まで。共有する情報と保存期間は<a href="{{ "/privacy.html" | relative_url }}">プライバシーポリシー</a>で確認できます。</p></div>
+    <div class="feature-card__copy"><p class="feature-card__number">06 / SHARE</p><h2>家族で共有する</h2><h3><span>買い物リストも節約記録も、</span>家族みんなで</h3><p>招待コードで家族グループに参加すると、買い物リストや節約記録を家族で共有できます。だれがいくら節約したかも、メンバーごとに確認できます。</p></div>
+    <div class="feature-card__visual" data-preview><span class="feature-card__visual-label">06 / SHARE</span><div class="screen-window"><img src="{{ "/assets/images/store/screenshots/family-sharing.webp" | relative_url }}" width="1080" height="2400" loading="lazy" alt="パパとママとわたしの節約を確認できる家族レポート画面"></div></div>
+    <p class="feature-card__hint">家族は無料版で3人、Premiumで7人まで。共有する情報と保存期間は<a href="{{ "/privacy.html" | relative_url }}">プライバシーポリシー</a>で確認できます。</p>
   </article>
 
   <article id="map" class="feature-card">
-    <div class="feature-card__visual"><span class="feature-card__visual-label">07 / MAP BETA</span><img src="{{ "/assets/images/store/screenshots/lowest-price-map.webp" | relative_url }}" width="810" height="1800" loading="lazy" alt="トクミルの最安値MAP画面"></div>
-    <div class="feature-card__copy"><p class="feature-card__number">07 / MAP BETA</p><h2>近くの最安値を探す</h2><h3>地図で見比べて、行くお店を決める</h3><p>値札をスキャンしたときに記録された周辺のお店の価格を、地図と一覧で確認。近くの価格を見比べて、行くお店を選べます。</p><p class="feature-card__hint">ベータ版の機能です。位置情報の利用は任意で、地域によってはデータが少なく表示されない場合があります。</p></div>
+    <div class="feature-card__copy"><p class="feature-card__number">07 / MAP BETA</p><h2>近くの最安値を探す</h2><h3><span>地図で見比べて、</span>行くお店を決める</h3><p>値札をスキャンしたときに記録された周辺のお店の価格を、地図と一覧で確認。近くの価格を見比べて、行くお店を選べます。</p></div>
+    <div class="feature-card__visual" data-preview><span class="feature-card__visual-label">07 / MAP BETA</span><div class="screen-window"><img src="{{ "/assets/images/store/screenshots/lowest-price-map.webp" | relative_url }}" width="1080" height="2400" loading="lazy" alt="トクミルの最安値MAP画面"></div></div>
+    <p class="feature-card__hint">ベータ版の機能です。位置情報の利用は任意で、地域によってはデータが少なく表示されない場合があります。</p>
   </article>
 </section>
 

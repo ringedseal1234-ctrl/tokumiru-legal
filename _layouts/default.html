@@ -10,6 +10,9 @@
       {{ content }}
     </main>
     {% include footer.html %}
+    {% if page.body_class == "home" or page.body_class == "features-page" %}
+      {% include preview.html %}
+    {% endif %}
     <script src="{{ "/assets/js/main.js" | relative_url }}?v={{ site.time | date: "%Y%m%d%H%M%S" }}" defer></script>
   </body>
 </html>

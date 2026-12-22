@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 620" fill="none">
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1.65" fill="#01945f" opacity=".42"/>
+    </pattern>
+    <path id="spark" d="M0 -25Q3 -3 20 0Q3 3 0 25Q-3 3 -20 0Q-3 -3 0 -25"/>
+    <g id="coin" stroke="#714818" stroke-width="2.5">
+      <ellipse cy="6" rx="33" ry="30" fill="#ef9d15"/>
+      <ellipse rx="33" ry="30" fill="#ffd540"/>
+      <ellipse rx="26" ry="23" stroke="#ffae13"/>
+      <path d="M-11 -12L0 2L11 -12M0 2V15M-10 3H10M-10 9H10" stroke-width="4.5" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <circle cx="327" cy="310" r="270" fill="#c9f3d9"/>
+  <circle cx="157" cy="209" r="96" fill="url(#dots)"/>
+  <circle cx="505" cy="411" r="100" fill="url(#dots)"/>
+  <path d="M31 363C-35 177 441 -2 581 157S411 611 165 519" stroke="#379c75" stroke-width="2.5" stroke-dasharray="5 9"/>
+  <use href="#spark" x="180" y="40" fill="#ffb600"/>
+  <use href="#spark" x="559" y="343" fill="#00925c"/>
+  <use href="#spark" x="595" y="315" transform="translate(298 157) scale(.5)" fill="#00925c"/>
+  <use href="#spark" x="468" y="551" fill="#ffb600"/>
+  <use href="#coin" transform="translate(110 137) rotate(-21) scale(1.12)"/>
+  <use href="#coin" transform="translate(552 475) rotate(22) scale(1.27)"/>
+  <use href="#coin" transform="translate(593 407) rotate(30) scale(.66)"/>
+  <g stroke="#163a30" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(521 140) rotate(24)">
+    <path d="M-6 -31C-14 -100 56 -141 53 -90C51 -52 2 -41 -6 -31"/>
+    <path d="M-55 0L-15 -51H15L55 0V86Q55 94 47 94H-47Q-55 94 -55 86Z" fill="#ffce37"/>
+    <circle cy="-29" r="7.5" fill="#fffdf6"/>
+    <path d="M-4 -29Q-8 -78 17 -99"/>
+    <path d="M-20 3L-1 26L17 3M-1 26V50M-17 28H15M-17 38H15" stroke-width="8"/>
+    <path d="M-38 62H38V79H-38Z" fill="#fff8d3" stroke="none"/>
+    <path d="M-34 65v11m9 -11v11m5 -11v11m15 -11v11m10 -11v11m6 -11v11m10 -11v11m11 -11v11" stroke-width="2"/>
+    <path d="M-13 66v9m14 -9v9m26 -9v9" stroke-width="4"/>
+  </g>
+</svg>

@@ -3,12 +3,15 @@ layout: page
 title: サポート
 eyebrow: Support
 lead: よくある質問、問い合わせ先、アカウントとデータの管理方法を案内します。
-hero_image: /assets/images/lp/document-photo.webp
-hero_width: 1774
-hero_height: 887
 description: トクミルのよくある質問と問い合わせ窓口
 permalink: /support.html
 ---
+
+<div class="support-shortcuts" aria-label="サポートの近道">
+  <a class="support-shortcut" href="#faq"><span class="support-shortcut__index">01</span><strong>まずFAQを確認</strong><span>価格や認識、位置情報について</span><b aria-hidden="true">↘</b></a>
+  <a class="support-shortcut" href="#contact"><span class="support-shortcut__index">02</span><strong>問い合わせる</strong><span>不具合や法的文書について</span><b aria-hidden="true">↘</b></a>
+  <a class="support-shortcut" href="#account-data"><span class="support-shortcut__index">03</span><strong>データを管理する</strong><span>削除の方法と保存期間</span><b aria-hidden="true">↘</b></a>
+</div>
 
 <h2 id="faq">よくある質問</h2>
 
@@ -45,12 +48,6 @@ permalink: /support.html
     <summary>アプリ内のリンクはアフィリエイトリンクですか？</summary>
     <div>一部のECサイトへのリンクにはアフィリエイト情報が含まれます。リンク経由で購入された場合、運営者が紹介料を受け取ることがあります。購入価格に上乗せされるものではありません。</div>
   </details>
-</div>
-
-<div class="support-shortcuts" aria-label="サポートの近道">
-  <a class="support-shortcut" href="#faq"><span class="support-shortcut__index">01</span><strong>まずFAQを確認</strong><span>価格や認識、位置情報について</span><b aria-hidden="true">↘</b></a>
-  <a class="support-shortcut" href="#contact"><span class="support-shortcut__index">02</span><strong>問い合わせる</strong><span>不具合や法的文書について</span><b aria-hidden="true">↘</b></a>
-  <a class="support-shortcut" href="#account-data"><span class="support-shortcut__index">03</span><strong>データを管理する</strong><span>削除の方法と保存期間</span><b aria-hidden="true">↘</b></a>
 </div>
 
 <section id="contact" class="support-contact-card">

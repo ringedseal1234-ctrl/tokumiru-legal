@@ -1,25 +1,24 @@
-<header class="site-header" data-site-header>
+<header class="site-header">
   <div class="site-header__inner">
     <a class="brand" href="{{ "/" | relative_url }}" aria-label="トクミル ホーム">
-      <span class="brand__mark" aria-hidden="true"><span>ト</span><i></i></span>
-      <span class="brand__name">トクミル</span>
+      {% include brand.html %}
     </a>
 
     <nav class="desktop-nav" aria-label="メインナビゲーション">
-      <a href="{{ "/features.html" | relative_url }}">できること</a>
-      <a href="{{ "/support.html" | relative_url }}">サポート</a>
-      <a href="{{ "/legal.html" | relative_url }}">法的情報</a>
+      <a href="{{ "/features.html" | relative_url }}"{% if page.url == "/features.html" %} aria-current="page"{% endif %}>できること</a>
+      <a href="{{ "/support.html" | relative_url }}"{% if page.url == "/support.html" %} aria-current="page"{% endif %}>サポート</a>
+      <a href="{{ "/legal.html" | relative_url }}"{% if page.url == "/legal.html" %} aria-current="page"{% endif %}>法的情報</a>
       <a class="desktop-nav__cta" href="{{ "/#journey" | relative_url }}">使い方を体験する <span aria-hidden="true">↗</span></a>
     </nav>
 
     <details class="mobile-nav">
-      <summary><span class="mobile-nav__label">メニュー</span><span class="mobile-nav__icon" aria-hidden="true">＋</span></summary>
+      <summary><span class="mobile-nav__label">メニュー</span><span class="mobile-nav__icon" aria-hidden="true"></span></summary>
       <nav aria-label="モバイルナビゲーション">
-        <a href="{{ "/" | relative_url }}">ホーム</a>
-        <a href="{{ "/features.html" | relative_url }}">できること</a>
-        <a href="{{ "/support.html" | relative_url }}">サポート</a>
-        <a href="{{ "/legal.html" | relative_url }}">法的情報</a>
-        <a href="{{ "/data-deletion.html" | relative_url }}">データ削除</a>
+        <a href="{{ "/" | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>ホーム</a>
+        <a href="{{ "/features.html" | relative_url }}"{% if page.url == "/features.html" %} aria-current="page"{% endif %}>できること</a>
+        <a href="{{ "/support.html" | relative_url }}"{% if page.url == "/support.html" %} aria-current="page"{% endif %}>サポート</a>
+        <a href="{{ "/legal.html" | relative_url }}"{% if page.url == "/legal.html" %} aria-current="page"{% endif %}>法的情報</a>
+        <a href="{{ "/data-deletion.html" | relative_url }}"{% if page.url == "/data-deletion.html" %} aria-current="page"{% endif %}>データ削除</a>
       </nav>
     </details>
   </div>

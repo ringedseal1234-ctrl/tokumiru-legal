@@ -1,0 +1,25 @@
+<svg aria-hidden="true" viewBox="0 0 48 48" width="40" height="40" stroke="currentColor" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+  {% case include.icon %}
+  {% when 'scan' %}
+    <path d="M6 16V7H15M33 7H42V16M42 32V41H33M15 41H6V32"/>
+    <path d="M13 15V33M18 15V33M24 15V33M32 15V33M36 15V33"/>
+    <path stroke="#008659" stroke-width="4" d="M4 24H44"/>
+  {% when 'record' %}
+    <path d="M10 5H37V42L32 39L26 42L20 39L15 42L10 39Z" fill="#fff"/>
+    <path d="M17 14H30M17 21H25M17 28H21"/>
+    <circle cx="34" cy="32" r="10" fill="#12ac74"/>
+    <path stroke="white" d="M30 32L33 35L38 29"/>
+  {% when 'map' %}
+    <path d="M5 18L17 14L31 18L43 14V37L31 41L17 37L5 41Z" fill="white"/>
+    <path d="M17 14V37M31 18V40"/>
+    <path d="M29 30C26 26 18 18 18 13A11 11 0 0 1 40 13Q40 19 29 30Z" fill="#18bd7e"/>
+    <circle cx="29" cy="13" r="4" fill="white"/>
+  {% when 'location' %}
+    <path d="M24 43Q9 27 9 19A15 15 0 0 1 39 19Q39 27 24 43Z"/><circle cx="24" cy="19" r="6" fill="#ffdc51"/>
+  {% when 'shield' %}
+    <path d="M24 4L40 10V22Q40 34 24 43Q8 34 8 22V10Z"/>
+    <path d="M16 23L22 29L33 17"/>
+  {% when 'delete' %}
+    <path d="M6 12H42M17 12V6H31V12M11 12L14 42H34L37 12M20 20V34M28 20V34"/>
+  {% endcase %}
+</svg>

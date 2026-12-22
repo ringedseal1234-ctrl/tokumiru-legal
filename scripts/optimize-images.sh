@@ -28,11 +28,13 @@ target_width() {
   case "$1" in
     # 404ページのカードで最大220px表示
     */app-icon/*)                  echo 512 ;;
-    # トップのヒーローで最大640px表示。原本が1024pxしかないので原寸のまま
+    # OGP用原本の配信用コピー
     */feature-graphic/*)           echo 0 ;;
     # できることページ末尾のテーマ紹介のみ。最大220px表示
     */screenshots/premium-themes.png) echo 540 ;;
-    # 端末スクショ全般。最大334px表示(トップの家族共有・最安値MAP)
+    # ヒーローで価格欄を最大約450pxまで拡大表示
+    */screenshots/price-comparison.png) echo 1080 ;;
+    # その他の端末スクショは最大約330px表示
     */screenshots/*)               echo 810 ;;
     *)                             echo 0 ;;
   esac

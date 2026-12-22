@@ -14,11 +14,11 @@ preload_image: /assets/images/store/screenshots/price-comparison.webp
       <h1 id="hero-title">みんなで得する<br><em>節約アプリ</em></h1>
       <p class="hero__tagline">本当の最安値を簡単比較</p>
       <p class="hero__description">商品と値札を撮るだけで、店頭とネットの<span>価格をその場で比較。</span>節約額も記録できます。</p>
+      {% include store-links.html %}
       <div class="hero__actions">
-        <a class="button" href="#journey">使い方を体験する <span aria-hidden="true">↓</span></a>
-        <a class="button button--secondary" href="{{ "/features.html" | relative_url }}">できることを見る <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="#journey">使い方を体験する <span aria-hidden="true">↓</span></a>
+        <a class="text-link" href="{{ "/features.html" | relative_url }}">できることを見る <span aria-hidden="true">↗</span></a>
       </div>
-      <p class="release-status"><span class="release-status__dot" aria-hidden="true"></span> Android版・iOS版を公開準備中</p>
     </div>
     <div class="market-art" data-preview="トクミルの価格比較画面">
       {% assign comparison = "/assets/images/store/screenshots/price-comparison.webp" | relative_url %}
@@ -136,4 +136,13 @@ preload_image: /assets/images/store/screenshots/price-comparison.webp
   <div class="content-shell"><header class="section-heading section-heading--center"><p class="eyebrow">Privacy first</p><h2>便利さの前に、<br><em>安心できること</em></h2><p>必要な情報だけを、必要なときにだけ使います。</p></header><div class="trust-grid"><article class="trust-item"><span class="trust-item__icon" aria-hidden="true">{% include symbol.html icon="location" %}</span><h3>位置情報は任意</h3><p>最安値MAPや店頭価格の登録に使うときだけ許可を求めます。</p></article><article class="trust-item"><span class="trust-item__icon" aria-hidden="true">{% include symbol.html icon="shield" %}</span><h3>共有されるのは価格だけ</h3><p>公開する価格情報に、投稿した人の情報は含めません。</p></article><article class="trust-item"><span class="trust-item__icon" aria-hidden="true">{% include symbol.html icon="delete" %}</span><h3>いつでも削除</h3><p>アカウントと関連データを、まとめて削除できます。</p></article></div></div>
 </section>
 
-<section class="section release-section" id="release"><div class="content-shell cta-band"><div><p class="eyebrow">Coming soon</p><h2>公開に向けて、準備中です。</h2><p>ストアでの公開後、ダウンロードページから App Store と Google Play へご案内します。</p></div><a class="button button--light" href="{{ "/dl.html" | relative_url }}">ダウンロード <span aria-hidden="true">↗</span></a></div></section>
+<section class="section release-section" id="release">
+  <div class="content-shell cta-band">
+    <div>
+      <p class="eyebrow">Download</p>
+      <h2>トクミルをダウンロード</h2>
+      {% include store-links.html %}
+    </div>
+    {% include download-qr.html %}
+  </div>
+</section>

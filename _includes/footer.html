@@ -11,6 +11,7 @@
       <div>
         <p class="footer-nav__title">サービス</p>
         <a href="{{ "/" | relative_url }}">ホーム</a>
+        <a href="{{ "/dl.html" | relative_url }}"{% if page.url == "/dl.html" %} aria-current="page"{% endif %}>ダウンロード</a>
         <a href="{{ "/features.html" | relative_url }}">できること</a>
         <a href="{{ "/support.html" | relative_url }}">サポート</a>
         <a href="{{ "/data-deletion.html" | relative_url }}">データの削除</a>

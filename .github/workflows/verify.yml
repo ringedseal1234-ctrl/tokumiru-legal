@@ -29,6 +29,7 @@ jobs:
         shell: bash
         run: |
           test -f _site/index.html
+          test -f _site/dl.html
           test -f _site/features.html
           test -f _site/support.html
           test -f _site/data-deletion.html

@@ -1,7 +1,20 @@
 (() => {
   'use strict';
 
+  // 共有リンクとQRコードの遷移先。PCや ?stay=1 では両ストアを選べる。
+  const download = document.querySelector('[data-store-redirect]');
+  if (download && new URLSearchParams(location.search).get('stay') !== '1') {
+    const ua = navigator.userAgent;
+    const isIOS = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    const store = isIOS ? 'ios' : /Android/.test(ua) ? 'android' : null;
+    const link = store && download.querySelector(`[data-store="${store}"]`);
+    if (link) location.replace(link.href);
+  }
+
   const menu = document.querySelector('.mobile-nav');
+  menu.addEventListener('click', event => {
+    if (event.target.closest('a')) menu.open = false;
+  });
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && menu.open) {
       menu.open = false;

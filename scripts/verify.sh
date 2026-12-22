@@ -16,6 +16,7 @@ bundle exec jekyll build --trace
 echo "==> required pages"
 required_files=(
   index.html
+  dl.html
   features.html
   support.html
   data-deletion.html

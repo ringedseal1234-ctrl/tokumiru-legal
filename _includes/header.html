@@ -8,13 +8,20 @@
       <a href="{{ "/features.html" | relative_url }}"{% if page.url == "/features.html" %} aria-current="page"{% endif %}>できること</a>
       <a href="{{ "/support.html" | relative_url }}"{% if page.url == "/support.html" %} aria-current="page"{% endif %}>サポート</a>
       <a href="{{ "/legal.html" | relative_url }}"{% if page.url == "/legal.html" %} aria-current="page"{% endif %}>法的情報</a>
-      <a class="desktop-nav__cta" href="{{ "/#journey" | relative_url }}">使い方を体験する <span aria-hidden="true">↗</span></a>
+      <a href="{{ "/#journey" | relative_url }}">使い方を体験する</a>
     </nav>
+    {% unless page.url == "/dl.html" %}
+      <a class="button header-download" href="{{ "/dl.html" | relative_url }}">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>
+        ダウンロード
+      </a>
+    {% endunless %}
 
     <details class="mobile-nav">
-      <summary><span class="mobile-nav__label">メニュー</span><span class="mobile-nav__icon" aria-hidden="true"></span></summary>
+      <summary aria-label="メニュー"><span class="mobile-nav__label">メニュー</span><span class="mobile-nav__icon" aria-hidden="true"></span></summary>
       <nav aria-label="モバイルナビゲーション">
         <a href="{{ "/" | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>ホーム</a>
+        <a href="{{ "/#journey" | relative_url }}">使い方を体験する</a>
         <a href="{{ "/features.html" | relative_url }}"{% if page.url == "/features.html" %} aria-current="page"{% endif %}>できること</a>
         <a href="{{ "/support.html" | relative_url }}"{% if page.url == "/support.html" %} aria-current="page"{% endif %}>サポート</a>
         <a href="{{ "/legal.html" | relative_url }}"{% if page.url == "/legal.html" %} aria-current="page"{% endif %}>法的情報</a>
